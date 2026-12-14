@@ -1,0 +1,22 @@
+
+subject,body,label
+"Free Prize","Congratulations! You won a free prize. Click here to claim now.",phishing
+"Account Suspended","Your account is suspended. Verify your password immediately.",phishing
+"Urgent Payment","Your payment failed. Update your banking details now.",phishing
+"Free Gift","Claim your free gift card today.",phishing
+"Security Alert","Login immediately to restore your account.",phishing
+"Lottery Winner","You are a lottery winner. Claim your reward now.",phishing
+"Password Expired","Click here to reset your password immediately.",phishing
+"Special Offer","Act now! You have won a special reward.",phishing
+"Verify Account","Confirm your account information to avoid suspension.",phishing
+"Bonus","You have received a free bonus. Claim it today.",phishing
+"College Assignment","Your assignment submission has been received.",safe
+"Meeting Reminder","Our team meeting is scheduled for tomorrow.",safe
+"Class Schedule","Your next class starts at 9 AM.",safe
+"Project Update","Please check the latest project report.",safe
+"Library Notice","Your borrowed book is due next Monday.",safe
+"Payment Receipt","Your payment was successfully received.",safe
+"Exam Timetable","The examination timetable is available.",safe
+"Team Discussion","Please join our project discussion this afternoon.",safe
+"Event Invitation","You are invited to our college event.",safe
+"Course Information","Your course registration has been confirmed.",safe
